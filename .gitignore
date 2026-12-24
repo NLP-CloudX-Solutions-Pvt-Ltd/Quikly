@@ -1,0 +1,16 @@
+# Vercel
+.vercel
+
+# Local tooling / editor
+.claude/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & dependencies
+.env
+.env.*
+node_modules/
