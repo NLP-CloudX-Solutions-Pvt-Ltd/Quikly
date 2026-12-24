@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantify — Intelligent Wealth Management &amp; Automated Investing</title>
+  <meta name="description" content="Build long-term wealth effortlessly with Quantify. Automated portfolios, transparent pricing, and real-time risk and tax insights backed by bank-grade security." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Quantify Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="#0A192F" />
+            <path d="M8 21L13.5 14.5L17.5 18L24 10" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="24" cy="10" r="2.2" fill="#10B981" />
+          </svg>
+        </span>
+        <span class="brand-name">Quantify</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features">Features</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#security">Security</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-text" data-open-modal="login">Log In</button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="signup">Get Started</button>
+      </div>
+
+      <button
+        type="button"
+        class="hamburger"
+        id="hamburgerBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#features" class="mobile-link">Features</a>
+        <a href="#calculator" class="mobile-link">Calculator</a>
+        <a href="#security" class="mobile-link">Security</a>
+        <a href="#faq" class="mobile-link">FAQ</a>
+        <div class="mobile-menu-actions">
+          <button type="button" class="btn btn-outline btn-full" data-open-modal="login">Log In</button>
+          <button type="button" class="btn btn-primary btn-full" data-open-modal="signup">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="trust-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L4 5.5V11.5C4 16.8 7.4 21.7 12 23C16.6 21.7 20 16.8 20 11.5V5.5L12 2Z" stroke="#10B981" stroke-width="2" stroke-linejoin="round" />
+              <path d="M9 12.2L11 14.2L15.2 10" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Bank-Grade 256-Bit Encryption</span>
+          </div>
+
+          <h1>Grow Your Wealth Smarter With Automated Precision</h1>
+
+          <p class="hero-subtitle">
+            Quantify builds and rebalances institutional-grade portfolios tailored to your risk profile and financial timeline. Keep more of every return with real-time tax optimization and zero hidden advisory surprises.
+          </p>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="signup">
+              Open Free Account
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <a href="#features" class="btn btn-secondary btn-lg">See How It Works</a>
+          </div>
+
+          <div class="hero-micro-proof">
+            <span><strong>3-minute</strong> onboarding</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span><strong>$500</strong> starting minimum</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>Cancel anytime</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portfolio performance dashboard preview">
+          <div class="dashboard-card">
+            <div class="dash-header">
+              <div>
+                <span class="dash-eyebrow">Managed Growth Portfolio</span>
+                <div class="dash-balance">$184,920.45</div>
+              </div>
+              <span class="live-yield-badge">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                +11.4% Annualized
+              </span>
+            </div>
+
+            <div class="dash-chart-box">
+              <div class="dash-chart-meta">
+                <span>12-Month Performance</span>
+                <strong class="positive-text">+$18,940.12 (+11.4%)</strong>
+              </div>
+              <svg class="dash-sparkline" viewBox="0 0 360 118" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Upward portfolio growth chart">
+                <defs>
+                  <linearGradient id="heroChartFill" x1="0" y1="0" x2="0" y2="118" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#10B981" stop-opacity="0.28" />
+                    <stop offset="100%" stop-color="#10B981" stop-opacity="0.0" />
+                  </linearGradient>
+                </defs>
+                <line x1="0" y1="28" x2="360" y2="28" stroke="#E2E8F0" stroke-dasharray="4 4" />
+                <line x1="0" y1="64" x2="360" y2="64" stroke="#E2E8F0" stroke-dasharray="4 4" />
+                <line x1="0" y1="100" x2="360" y2="100" stroke="#E2E8F0" stroke-dasharray="4 4" />
+                <path d="M0 98 C35 94, 52 84, 82 86 C115 88, 130 62, 165 65 C195 68, 220 42, 255 44 C290 46, 320 22, 360 14 L360 118 L0 118 Z" fill="url(#heroChartFill)" />
+                <path d="M0 98 C35 94, 52 84, 82 86 C115 88, 130 62, 165 65 C195 68, 220 42, 255 44 C290 46, 320 22, 360 14" stroke="#10B981" stroke-width="3" stroke-linecap="round" />
+                <circle cx="360" cy="14" r="5" fill="#10B981" stroke="#FFFFFF" stroke-width="2" />
+              </svg>
+              <div class="dash-axis">
+                <span>Jan</span>
+                <span>Apr</span>
+                <span>Jul</span>
+                <span>Oct</span>
+                <span>Now</span>
+              </div>
+            </div>
+
+            <div class="dash-allocation">
+              <div class="alloc-header">
+                <span>Target Asset Allocation</span>
+                <span class="alloc-status">Auto-Balanced</span>
+              </div>
+              <div class="alloc-bar" aria-hidden="true">
+                <span class="seg-equities" style="width: 58%"></span>
+                <span class="seg-bonds" style="width: 24%"></span>
+                <span class="seg-intl" style="width: 12%"></span>
+                <span class="seg-cash" style="width: 6%"></span>
+              </div>
+              <ul class="alloc-legend">
+                <li><span class="swatch seg-equities"></span>US Equities <strong>58%</strong></li>
+                <li><span class="swatch seg-bonds"></span>Treasury Bonds <strong>24%</strong></li>
+                <li><span class="swatch seg-intl"></span>Global Index <strong>12%</strong></li>
+                <li><span class="swatch seg-cash"></span>Yield Cash <strong>6%</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Social Proof & Trust Bar -->
+    <section class="trust-bar" aria-label="Platform metrics and security certifications">
+      <div class="container trust-inner">
+        <div class="trust-stats">
+          <div class="stat-item">
+            <span class="stat-value">$500M+</span>
+            <span class="stat-label">Assets Tracked</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">4.9/5</span>
+            <span class="stat-label">User Rating</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Zero</span>
+            <span class="stat-label">Hidden Fees</span>
+          </div>
+        </div>
+
+        <div class="compliance-badges" aria-label="Compliance and security partners">
+          <div class="badge-chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L4 5.5V11.5C4 16.8 7.4 21.7 12 23C16.6 21.7 20 16.8 20 11.5V5.5L12 2Z" stroke="currentColor" stroke-width="2" />
+            </svg>
+            <span>SOC 2 Type II</span>
+          </div>
+          <div class="badge-chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="4" y="10" width="16" height="11" rx="2" stroke="currentColor" stroke-width="2" />
+              <path d="M8 10V7C8 4.8 9.8 3 12 3C14.2 3 16 4.8 16 7V10" stroke="currentColor" stroke-width="2" />
+            </svg>
+            <span>256-Bit AES TLS</span>
+          </div>
+          <div class="badge-chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+              <path d="M8.5 12.5L10.8 14.8L15.8 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span>SEC Registered</span>
+          </div>
+          <div class="badge-chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 20H21M5 20V9L12 4L19 9V20" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+            </svg>
+            <span>SIPC Insured*</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Core Features Grid (3 Columns) -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why Quantify</span>
+          <h2>Engineered for Compounding Clarity</h2>
+          <p>Replace fragmented spreadsheets and high-fee advisors with one unified wealth operating system.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M4 17L10 11L14 15L20 8" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M16 8H20V12" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="3" y="3" width="18" height="18" rx="4" stroke="#0A192F" stroke-width="1.6" stroke-opacity="0.2" />
+              </svg>
+            </div>
+            <h3>Automated Wealth Building</h3>
+            <p>Set recurring deposits once and let our intelligent allocation engine invest across diversified low-cost ETFs, automatically rebalancing as markets move.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="#10B981" stroke-width="2.2" />
+                <path d="M12 7V17M14.8 9.4C14.8 8.3 13.6 7.5 12 7.5C10.4 7.5 9.3 8.3 9.3 9.4C9.3 10.6 10.5 11.1 12 11.5C13.5 11.9 14.8 12.4 14.8 13.7C14.8 14.9 13.6 15.7 12 15.7C10.3 15.7 9.2 14.9 9.2 13.8" stroke="#0A192F" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Transparent Pricing &amp; Low Fees</h3>
+            <p>Pay a flat, predictable 0.25% annual management fee with zero account maintenance charges, zero trading commissions, and zero hidden fund markups.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3V12L18 15" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M21 12C21 16.97 16.97 21 12 21C7.03 21 3 16.97 3 12C3 7.03 7.03 3 12 3" stroke="#0A192F" stroke-width="2" stroke-linecap="round" />
+                <circle cx="18" cy="6" r="2.5" fill="#10B981" />
+              </svg>
+            </div>
+            <h3>Real-Time Risk &amp; Tax Insights</h3>
+            <p>Monitor portfolio volatility, sector exposure, and automated tax-loss harvesting opportunities live—designed to protect downside and boost after-tax returns.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Financial Return Calculator -->
+    <section class="section calculator-section" id="calculator">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Wealth Projection Engine</span>
+          <h2>Simulate Your Long-Term Return Potential</h2>
+          <p>Adjust your starting deposit, monthly contributions, timeline, and expected annual yield to preview compound growth in real time.</p>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-controls">
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="initialInvestment">Initial Investment</label>
+                <output id="initialInvestmentVal" for="initialInvestment">$10,000</output>
+              </div>
+              <input
+                type="range"
+                id="initialInvestment"
+                min="500"
+                max="250000"
+                step="500"
+                value="10000"
+              />
+              <div class="slider-bounds">
+                <span>$500</span>
+                <span>$250,000</span>
+              </div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="monthlyContribution">Monthly Contribution</label>
+                <output id="monthlyContributionVal" for="monthlyContribution">$750</output>
+              </div>
+              <input
+                type="range"
+                id="monthlyContribution"
+                min="0"
+                max="10000"
+                step="50"
+                value="750"
+              />
+              <div class="slider-bounds">
+                <span>$0/mo</span>
+                <span>$10,000/mo</span>
+              </div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="timeHorizon">Time Horizon (Years)</label>
+                <output id="timeHorizonVal" for="timeHorizon">15 Years</output>
+              </div>
+              <input
+                type="range"
+                id="timeHorizon"
+                min="1"
+                max="40"
+                step="1"
+                value="15"
+              />
+              <div class="slider-bounds">
+                <span>1 Year</span>
+                <span>40 Years</span>
+              </div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label-row">
+                <label for="annualReturn">Expected Annual Return (%)</label>
+                <output id="annualReturnVal" for="annualReturn">8.5%</output>
+              </div>
+              <input
+                type="range"
+                id="annualReturn"
+                min="1"
+                max="15"
+                step="0.5"
+                value="8.5"
+              />
+              <div class="slider-bounds">
+                <span>1.0%</span>
+                <span>15.0%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="calc-summary-hero">
+              <span class="calc-result-label">Projected Total Value</span>
+              <div class="calc-total-value" id="projectedTotal">$297,842</div>
+              <span class="calc-subnote" id="calcTimelineNote">Estimated portfolio value after 15 years</span>
+            </div>
+
+            <div class="calc-metrics-row">
+              <div class="calc-metric-box">
+                <span class="metric-dot principal" aria-hidden="true"></span>
+                <div>
+                  <span class="metric-title">Total Invested</span>
+                  <strong class="metric-val" id="totalInvested">$145,000</strong>
+                </div>
+              </div>
+              <div class="calc-metric-box">
+                <span class="metric-dot gains" aria-hidden="true"></span>
+                <div>
+                  <span class="metric-title">Estimated Gains</span>
+                  <strong class="metric-val positive-text" id="estimatedGains">$152,842</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-progress-wrapper" aria-label="Principal versus estimated gains ratio">
+              <div class="calc-progress-labels">
+                <span id="investedPctLabel">Principal: 49%</span>
+                <span id="gainsPctLabel">Gains: 51%</span>
+              </div>
+              <div class="calc-progress-bar">
+                <div class="calc-progress-principal" id="progressPrincipal" style="width: 49%"></div>
+                <div class="calc-progress-gains" id="progressGains" style="width: 51%"></div>
+              </div>
+            </div>
+
+            <div class="calc-canvas-wrap">
+              <canvas id="growthChart" aria-label="Projected investment growth chart" role="img"></canvas>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-full" data-open-modal="signup">
+              Start Building This Portfolio
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Security & Compliance Section -->
+    <section class="section security-section" id="security">
+      <div class="container security-grid">
+        <div class="security-copy">
+          <span class="section-eyebrow section-eyebrow-light">Institutional Custody &amp; Trust</span>
+          <h2>Security Engineered at Every Layer</h2>
+          <p class="security-lead">
+            Your capital and personal data are protected by multi-layered cryptographic controls, strict regulatory oversight, and segregated custodial accounts.
+          </p>
+
+          <ul class="security-list">
+            <li>
+              <div class="sec-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2L4 5.5V11.5C4 16.8 7.4 21.7 12 23C16.6 21.7 20 16.8 20 11.5V5.5L12 2Z" stroke="#10B981" stroke-width="2" />
+                  <path d="M9 12L11 14L15.5 9.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <h3>Regulatory Compliance &amp; Segregated Custody</h3>
+                <p>Client assets are held at qualified third-party custodians with SIPC protection up to $500,000 (including $250,000 for cash claims) and continuous audit trails.</p>
+              </div>
+            </li>
+            <li>
+              <div class="sec-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="10" width="16" height="11" rx="2" stroke="#10B981" stroke-width="2" />
+                  <path d="M8 10V7C8 4.8 9.8 3 12 3C14.2 3 16 4.8 16 7V10" stroke="#10B981" stroke-width="2" />
+                </svg>
+              </div>
+              <div>
+                <h3>256-Bit AES &amp; TLS 1.3 Data Encryption</h3>
+                <p>Sensitive financial records and bank link tokens are encrypted at rest with AES-256 and transmitted exclusively over TLS 1.3 channels with zero plaintext storage.</p>
+              </div>
+            </li>
+            <li>
+              <div class="sec-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="7" y="2" width="10" height="20" rx="2" stroke="#10B981" stroke-width="2" />
+                  <circle cx="12" cy="18" r="1" fill="#10B981" />
+                </svg>
+              </div>
+              <div>
+                <h3>Hardware &amp; App Two-Factor Authentication</h3>
+                <p>Enforce biometric passkeys, authenticator-app TOTP, and instant withdrawal confirmation alerts on every account action.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="security-visual">
+          <div class="security-panel">
+            <div class="sec-panel-top">
+              <span class="sec-status-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                All Security Systems Active
+              </span>
+              <span class="sec-protocol">SOC 2 Type II Audited</span>
+            </div>
+
+            <div class="sec-check-cards">
+              <div class="sec-check-item">
+                <span class="sec-check-title">Vault Encryption</span>
+                <span class="sec-check-badge">AES-256-GCM</span>
+              </div>
+              <div class="sec-check-item">
+                <span class="sec-check-title">Multi-Factor Auth (2FA)</span>
+                <span class="sec-check-badge">Passkey + TOTP</span>
+              </div>
+              <div class="sec-check-item">
+                <span class="sec-check-title">Custodial Segregation</span>
+                <span class="sec-check-badge">Verified Daily</span>
+              </div>
+              <div class="sec-check-item">
+                <span class="sec-check-title">Real-Time Anomaly Monitor</span>
+                <span class="sec-check-badge">24/7 Active</span>
+              </div>
+            </div>
+
+            <div class="sec-panel-footer">
+              <span>Zero unauthorized breaches since launch</span>
+              <strong>99.99% Uptime</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Testimonials -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Trusted by Modern Investors</span>
+          <h2>Real Results From Long-Term Clients</h2>
+          <p>Hear how professionals and founders use Quantify to automate disciplined wealth growth.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              "Moving our family reserves to Quantify cut our advisory fees by more than half. The automated rebalancing kept us steady through market swings without lifting a finger."
+            </blockquote>
+            <div class="testimonial-footer">
+              <div class="avatar" aria-hidden="true">ER</div>
+              <div class="author-meta">
+                <strong>Elena Rostova</strong>
+                <span>Principal Product Designer, Seattle</span>
+              </div>
+              <span class="verified-tag">Verified Investor</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              "The real-time tax and risk breakdown gives me complete visibility across equities and treasuries. I finally feel confident that my monthly contributions are working efficiently."
+            </blockquote>
+            <div class="testimonial-footer">
+              <div class="avatar" aria-hidden="true">MC</div>
+              <div class="author-meta">
+                <strong>Marcus Chen</strong>
+                <span>Engineering Director, Austin</span>
+              </div>
+              <span class="verified-tag">Verified Investor</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              "Onboarding took three minutes and transfers settle reliably. Having institutional security controls and transparent 0.25% pricing in one place is unmatched."
+            </blockquote>
+            <div class="testimonial-footer">
+              <div class="avatar" aria-hidden="true">SP</div>
+              <div class="author-meta">
+                <strong>Sonia Patel</strong>
+                <span>Healthcare Founder, Boston</span>
+              </div>
+              <span class="verified-tag">Verified Investor</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Interactive FAQ Accordion -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-eyebrow">Common Questions</span>
+          <h2>Everything You Need to Know</h2>
+          <p>Clear answers on account safety, fees, minimums, and accessing your funds.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>How is my money kept safe at Quantify?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <p>All client investment accounts are held in segregated custody with a regulated clearing partner and carry SIPC protection up to $500,000 (including up to $250,000 for cash). Your login and transfers are further protected by AES-256 encryption, TLS 1.3, and mandatory two-factor authentication.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>What is the minimum deposit required to open an account?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>You can open and configure your portfolio for free and begin investing with as little as $500. Once funded, automated recurring contributions can be scheduled for any amount starting at $25 per deposit.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>Are there any hidden fees, trading commissions, or lock-up penalties?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>No. Quantify charges a single flat 0.25% annual advisory fee calculated daily and billed monthly. There are zero commissions for rebalancing trades, zero account opening or closing fees, and zero lock-up periods.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>How fast can I withdraw my funds if I need liquidity?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>You can request a partial or full withdrawal anytime directly from your dashboard. Trades settle under standard T+1 market settlement, and ACH transfers to your linked bank account typically arrive within 1 to 3 business days with zero withdrawal fees.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>How does automated rebalancing and tax optimization work?</span>
+                <span class="faq-chevron" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>Whenever market movements push your holdings outside your target risk bands, our engine uses incoming dividends and deposits first to rebalance without unnecessary taxable sales, while continuously scanning for tax-loss harvesting opportunities in taxable accounts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer & Legal Disclaimer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand brand-footer">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+                <rect width="32" height="32" rx="8" fill="#112240" />
+                <path d="M8 21L13.5 14.5L17.5 18L24 10" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="24" cy="10" r="2.2" fill="#10B981" />
+              </svg>
+            </span>
+            <span class="brand-name">Quantify</span>
+          </a>
+          <p class="footer-tagline">
+            Automated wealth management built for clarity, low fees, and institutional-grade security.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#features">Core Features</a></li>
+            <li><a href="#calculator">Return Calculator</a></li>
+            <li><a href="#security">Security &amp; Custody</a></li>
+            <li><a href="#testimonials">Client Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#faq">Help &amp; FAQ</a></li>
+            <li><button type="button" class="footer-btn-link" data-open-modal="signup">Open Account</button></li>
+            <li><button type="button" class="footer-btn-link" data-open-modal="login">Client Log In</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="contact-list">
+            <li><a href="mailto:support@quantify.com">support@quantify.com</a></li>
+            <li>+1 (800) 555-0194</li>
+            <li>548 Market St, Suite 4200<br />San Francisco, CA 94104</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="legal-disclaimer">
+        <p>
+          <strong>Important Financial Risk Disclaimer:</strong> Investing involves risk, including the possible loss of principal. Past performance does not guarantee future results, and projected returns shown in the interactive calculator are hypothetical illustrations for educational purposes only and do not reflect actual investment outcomes, taxes, or market volatility. Advisory services are offered by Quantify LLC. *SIPC protection covers custodial failure up to $500,000 ($250,000 cash limit) and does not protect against market losses. Please review our Form ADV and Terms of Service before investing.
+        </p>
+        <p class="copyright">&copy; 2026 Quantify. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Auth / Onboarding Modal -->
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close dialog">&times;</button>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab active" role="tab" aria-selected="true" data-modal-tab="signup">Open Free Account</button>
+        <button type="button" class="modal-tab" role="tab" aria-selected="false" data-modal-tab="login">Log In</button>
+      </div>
+
+      <h2 id="modalTitle" class="modal-heading">Create Your Quantify Account</h2>
+      <p class="modal-sub" id="modalSubtext">Start with a personalized portfolio preview in under 3 minutes.</p>
+
+      <form id="authForm" novalidate>
+        <div class="form-field" id="nameFieldGroup">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Alex Morgan" autocomplete="name" />
+        </div>
+
+        <div class="form-field">
+          <label for="emailInput">Email Address</label>
+          <input type="email" id="emailInput" name="email" placeholder="alex@company.com" autocomplete="email" required />
+        </div>
+
+        <div class="form-field">
+          <label for="passwordInput">Password</label>
+          <input type="password" id="passwordInput" name="password" placeholder="Minimum 8 characters" minlength="8" required />
+        </div>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+
+        <button type="submit" class="btn btn-primary btn-full" id="modalSubmitBtn">Open Free Account</button>
+      </form>
+
+      <div class="modal-success" id="modalSuccess" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h3 id="successHeading">Account Request Received</h3>
+        <p id="successText">Check your inbox to verify your email and complete your Quantify onboarding.</p>
+        <button type="button" class="btn btn-primary btn-full" id="successDoneBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
